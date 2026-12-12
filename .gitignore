@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.spec
+*.tmp
+*.exe
+*.lnk
+*.zip
+.build/
+release/
+settings.json
+focus-history.json
+timer-icon-preview.png
